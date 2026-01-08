@@ -1,4 +1,4 @@
-// const cars = ['A', 'B', 'C', 'D', 'E'];
+// const cars = ['A', 'B', 'C', 'D', 'E']; 
 
 // for (let i = 0; ; i++) {
 //   if (i <= 10) {
